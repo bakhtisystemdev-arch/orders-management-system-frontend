@@ -1,4 +1,32 @@
+# -----------------------------
+# Dependencies
+# -----------------------------
+node_modules/
+.pnpm-store/
+.npm/
+
+# -----------------------------
+# Environment variables (secrets)
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# Build output
+# -----------------------------
+dist/
+build/
+
+# -----------------------------
+# Vite
+# -----------------------------
+.vite/
+vite.config.ts.timestamp-*
+
+# -----------------------------
 # Logs
+# -----------------------------
 logs
 *.log
 npm-debug.log*
@@ -6,41 +34,42 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
-# Node modules
-node_modules/
+# -----------------------------
+# Cache
+# -----------------------------
+.cache/
+.temp/
+.tmp/
 
-# Build output
-dist/
-build/
+# -----------------------------
+# Testing
+# -----------------------------
+coverage/
 
-# Vite
-.vite/
+# -----------------------------
+# TypeScript
+# -----------------------------
+*.tsbuildinfo
 
-# Environment variables
-.env
-.env.local
-.env.*.local
+# -----------------------------
+# OS files
+# -----------------------------
+.DS_Store
+Thumbs.db
 
-# Dependency directories
-.pnpm-store/
-
-# Editor directories and files
+# -----------------------------
+# IDE / Editor
+# -----------------------------
 .vscode/*
 !.vscode/extensions.json
-.idea
-.DS_Store
+.idea/
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
-*.sw?
+*.swp
 
-# TypeScript
-*.tsbuildinfo
-
-# Optional cache
-.cache/
-.temp/
-
-# Coverage
-coverage/
+# -----------------------------
+# Misc
+# -----------------------------
+*.local
